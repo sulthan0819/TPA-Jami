@@ -1,0 +1,181 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+header {
+    background-color: #1f7a4d;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+}
+nav {
+    background-color: #155c3a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #f5f5f5;
+    border-radius: 15px;
+}
+
+main h2 {
+    font-size: 30px;
+}
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: #f5f5f5;
+    border-radius: 15px;
+}
+
+main h2 {
+    font-size: 30px;
+}
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #155c3a;
+    color: white;
+    text-align: center;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f7a4d;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+section {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+section h2 {
+    margin-bottom: 10px;
+}.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1f7a4d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    main {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+}
+.card a,
+main > a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1f7a4d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover,
+main > a:hover {
+    text-decoration: underline;
+}
+.about-box {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.about-box h3 {
+    margin-top: 0;
+}
+.back-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #1f7a4d;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.back-button:hover {
+    background-color: #155c3a;
+}
