@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -9,68 +10,100 @@
 
     <header>
         <nav>
-    <a href="index.html">Beranda</a>
-    <a href="tentang.html">Tentang</a>
-    <a href="santri.html">Santri</a>
-    <a href="jadwal.html">Jadwal</a>
-    <a href="pengumuman.html">Pengumuman</a>
-</nav>
+            <a href="index.html">Beranda</a>
+            <a href="tentang.html">Tentang</a>
+            <a href="santri.html">Santri</a>
+            <a href="jadwal.html">Jadwal</a>
+            <a href="pengumuman.html">Pengumuman</a>
+        </nav>
+
         <h1>TPA Jami</h1>
         <p>Data Santri</p>
     </header>
 
     <main>
         <h2>Data Santri TPA Jami</h2>
+        <div class="search-box">
+    <input type="text" id="searchSantri" placeholder="🔎 Cari nama santri...">
+</div>
+        <p class="jumlah-santri">Jumlah Santri: <strong>9 Orang</strong></p>
 
-        <p><table>
-    <tr>
-        <th>No</th>
-        <th>Nama Santri</th>
-    </tr>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Nama Santri</th>
+            </tr>
 
-    <tr>
-        <td>1</td>
-        <td>Asyifa</td>
-    </tr>
+            <tr>
+                <td>1</td>
+                <td>Asyifa</td>
+            </tr>
 
-    <tr>
-        <td>2</td>
-        <td>Mutia Azzahra</td>
-    </tr>
+            <tr>
+                <td>2</td>
+                <td>Mutia Azzahra</td>
+            </tr>
 
-    <tr>
-        <td>3</td>
-        <td>Iffa</td>
-    </tr>
+            <tr>
+                <td>3</td>
+                <td>Iffa</td>
+            </tr>
 
-    <tr>
-        <td>4</td>
-        <td>Alya</td>
-    </tr>
+            <tr>
+                <td>4</td>
+                <td>Alya</td>
+            </tr>
 
-    <tr>
-        <td>5</td>
-        <td>Navia</td>
-    </tr>
+            <tr>
+                <td>5</td>
+                <td>Navia</td>
+            </tr>
 
-    <tr>
-        <td>6</td>
-        <td>Keisya Anindita</td>
-    </tr>
+            <tr>
+                <td>6</td>
+                <td>Keisya Anindita</td>
+            </tr>
 
-    <tr>
-        <td>7</td>
-        <td>Keisya</td>
-    </tr>
+            <tr>
+                <td>7</td>
+                <td>Keisya</td>
+            </tr>
 
-    <tr>
-        <td>8</td>
-        <td>Falin</td>
-    </tr>
-</table></p>
+            <tr>
+                <td>8</td>
+                <td>Falin</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>Naura</td>
+            </tr>
+        </table>
+
+        <br>
 
         <a href="index.html">← Kembali ke Beranda</a>
     </main>
 
+</body>
+</html>
+        <a href="index.html">← Kembali ke Beranda</a>
+    </main>
+<script>
+    const searchInput = document.getElementById("searchSantri");
+    const rows = document.querySelectorAll("table tr");
+
+    searchInput.addEventListener("input", function () {
+        const keyword = this.value.toLowerCase();
+
+        rows.forEach((row, index) => {
+            if (index === 0) return;
+
+            const nama = row.cells[1].textContent.toLowerCase();
+
+            row.style.display = nama.includes(keyword) ? "" : "none";
+        });
+    });
+</script>
 </body>
 </html>
