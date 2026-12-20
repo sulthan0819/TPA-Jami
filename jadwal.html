@@ -1,101 +1,336 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
+
 <head>
-    <title>Jadwal - TPA Jami</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jadwal | TPA Jami</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-    <a href="index.html">Beranda</a>
-    <a href="tentang.html">Tentang</a>
-    <a href="santri.html">Santri</a>
-    <a href="jadwal.html">Jadwal</a>
-    <a href="pengumuman.html">Pengumuman</a>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="nav-logo">
+        🕌 TPA Jami
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        onclick="toggleMenu()">
+
+        ☰
+
+    </button>
+
+
+    <div
+        class="nav-links"
+        id="navLinks">
+
+        <a href="index.html">
+            Beranda
+        </a>
+
+        <a href="tentang.html">
+            Tentang
+        </a>
+
+        <a href="santri.html">
+            Santri
+        </a>
+
+        <a href="jadwal.html">
+            Jadwal
+        </a>
+
+        <a href="pengumuman.html">
+            Pengumuman
+        </a>
+
+        <a href="galeri.html">
+            Galeri
+        </a>
+
+    </div>
+
 </nav>
-        <h1>TPA Jami</h1>
-        <p>Jadwal Kegiatan</p>
-    </header>
-
-    <main>
-        <h2>Jadwal TPA Jami</h2>
-
-        <p>Sabtu & minggu Kegiatan belajar </p>
-        <p></p>
-<h3>Pekan 1</h3>
-
-<table>
-    <tr>
-        <th>Hari</th>
-        <th>Kegiatan</th>
-    </tr>
-    <tr>
-        <td>Sabtu</td>
-        <td>1. Membaca Iqro'<br>2. Belajar Bahasa Arab</td>
-    </tr>
-    <tr>
-        <td>Minggu</td>
-        <td>1. Membaca Iqro'<br>2. Tebak-tebakan Random</td>
-    </tr>
-</table>
 
 
-<h3>Pekan 2</h3>
 
-<table>
-    <tr>
-        <th>Hari</th>
-        <th>Kegiatan</th>
-    </tr>
-    <tr>
-        <td>Sabtu</td>
-        <td>1. Membaca Iqro'<br>2. Mewarnai</td>
-    </tr>
-    <tr>
-        <td>Minggu</td>
-        <td>1. Membaca Iqro'<br>2. Belajar Bahasa Arab</td>
-    </tr>
-</table>
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        Jadwal Kegiatan
+    </h1>
+
+    <p>
+        Jadwal kegiatan belajar TPA Jami
+    </p>
+
+</header>
 
 
-<h3>Pekan 3</h3>
 
-<table>
-    <tr>
-        <th>Hari</th>
-        <th>Kegiatan</th>
-    </tr>
-    <tr>
-        <td>Sabtu</td>
-        <td>1. Membaca Iqro'<br>2. Sambung Ayat Juz 30</td>
-    </tr>
-    <tr>
-        <td>Minggu</td>
-        <td>1. Membaca Iqro'<br>2. Teka-teki Random</td>
-    </tr>
-</table>
+<main>
 
 
-<h3>Pekan 4</h3>
+    <!-- INTRO -->
 
-<table>
-    <tr>
-        <th>Hari</th>
-        <th>Kegiatan</th>
-    </tr>
-    <tr>
-        <td>Sabtu</td>
-        <td>1. Membaca Iqro'<br>2. Game Random</td>
-    </tr>
-    <tr>
-        <td>Minggu</td>
-        <td>1. Membaca Iqro'<br>2. Evaluasi Bersama</td>
-    </tr>
-</table>
-        <a href="index.html">← Kembali ke Beranda</a>
-    </main>
+    <section class="profile-box">
 
-</body>
-</html>
+        <h2>
+            📅 Jadwal TPA Jami
+        </h2>
+
+        <p>
+            Kegiatan belajar TPA Jami dilaksanakan
+            setiap hari Sabtu dan Minggu dengan
+            rangkaian kegiatan yang berbeda
+            setiap pekan.
+        </p>
+
+        <p>
+            Setiap kegiatan diawali dengan
+            membaca Iqro' kemudian dilanjutkan
+            dengan kegiatan pembelajaran,
+            kreativitas, permainan, atau evaluasi.
+        </p>
+
+    </section>
+
+
+
+    <!-- RINGKASAN -->
+
+    <section>
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <h3>
+                    📖 Sabtu
+                </h3>
+
+                <p>
+                    Pembelajaran Al-Qur'an dan
+                    kegiatan utama setiap pekan.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    📚 Minggu
+                </h3>
+
+                <p>
+                    Pembelajaran, permainan,
+                    dan kegiatan bersama santri.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    🗓️ 4 Pekan
+                </h3>
+
+                <p>
+                    Program kegiatan disusun
+                    dalam siklus empat pekan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PEKAN 1 -->
+
+    <section>
+
+        <h2 class="section-title">
+            📘 Pekan 1
+        </h2>
+
+        <p>
+            Pembelajaran Bahasa Arab dan
+            kegiatan permainan sederhana.
+        </p>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Hari</th>
+                        <th>Kegiatan</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <strong>Sabtu</strong>
+                        </td>
+
+                        <td>
+                            1. Membaca Iqro'<br>
+                            2. Belajar Bahasa Arab
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <strong>Minggu</strong>
+                        </td>
+
+                        <td>
+                            1. Membaca Iqro'<br>
+                            2. Tebak-tebakan Random
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PEKAN 2 -->
+
+    <section>
+
+        <h2 class="section-title">
+            🎨 Pekan 2
+        </h2>
+
+        <p>
+            Mengembangkan kreativitas dan
+            mengenalkan Bahasa Arab.
+        </p>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Hari</th>
+                        <th>Kegiatan</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <strong>Sabtu</strong>
+                        </td>
+
+                        <td>
+                            1. Membaca Iqro'<br>
+                            2. Mewarnai
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <strong>Minggu</strong>
+                        </td>
+
+                        <td>
+                            1. Membaca Iqro'<br>
+                            2. Belajar Bahasa Arab
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PEKAN 3 -->
+
+    <section>
+
+        <h2 class="section-title">
+            🔗 Pekan 3
+        </h2>
+
+        <p>
+            Melatih hafalan melalui sambung ayat
+            dan kegiatan teka-teki.
+        </p>
+
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Hari</th>
+                        <th>Kegiatan</th>
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            <

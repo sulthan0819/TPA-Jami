@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Galeri | TPA Jami</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="nav-logo">
+        🕌 TPA Jami
+    </div>
+
+    <button class="menu-toggle"
+        onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="index.html">
+            Beranda
+        </a>
+
+        <a href="tentang.html">
+            Tentang
+        </a>
+
+        <a href="santri.html">
+            Santri
+        </a>
+
+        <a href="jadwal.html">
+            Jadwal
+        </a>
+
+        <a href="pengumuman.html">
+            Pengumuman
+        </a>
+
+        <a href="galeri.html">
+            Galeri
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        Galeri TPA Jami
+    </h1>
+
+    <p>
+        Dokumentasi kegiatan dan kebersamaan santri
+    </p>
+
+</header>
+
+
+<main>
+
+
+    <!-- GALERI -->
+
+    <section class="section gallery-page">
+
+        <div class="section-title">
+
+            <p>
+                DOKUMENTASI
+            </p>
+
+            <h2>
+                Kegiatan Santri TPA Jami
+            </h2>
+
+            <span>
+                Momen belajar, bermain, dan tumbuh
+                bersama santri TPA Jami.
+            </span>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+
+            <!-- FOTO 1 -->
+
+            <div class="gallery-card">
+
+                <img
+                    src="galeri1.jpeg"
+                    alt="Kegiatan Santri TPA Jami"
+                >
+
+                <div class="gallery-caption">
+
+                    <h3>
+                        Kegiatan Santri
+                    </h3>
+
+                    <p>
+                        Dokumentasi kebersamaan
+                        santri TPA Jami.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOTO 2 -->
+
+            <div class="gallery-card">
+
+                <div class="gallery-empty">
+
+                    <span>
+                        +
+                    </span>
+
+                    <p>
+                        Foto berikutnya
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOTO 3 -->
+
+            <div class="gallery-card">
+
+                <div class="gallery-empty">
+
+                    <span>
+                        +
+                    </span>
+
+                    <p>
+                        Foto berikutnya
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOTO 4 -->
+
+            <div class="gallery-card">
+
+                <div class="gallery-empty">
+
+                    <span>
+                        +
+                    </span>
+
+                    <p>
+                        Foto berikutnya
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        🕌 TPA Jami
+    </h3>
+
+    <p>
+        Belajar Al-Qur'an,
+        Membentuk Generasi Qur'ani
+    </p>
+
+    <p>
+        © 2026 TPA Jami.
+        Semua hak dilindungi.
+    </p>
+
+</footer>
+
+
+<!-- MENU MOBILE -->
+
+<script>
+
+function toggleMenu() {
+
+    const navLinks =
+        document.getElementById("navLinks");
+
+    navLinks.classList.toggle("active");
+
+}
+
+</script>
+
+
+</body>
+
+</html>
+
+Setelah itu
+
+Di "index.html", bagian navbar:
+
+<a href="#galeri">Galeri</a>
+
+ubah menjadi:
+
+<a href="galeri.html">Galeri</a>

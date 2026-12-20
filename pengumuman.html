@@ -1,52 +1,324 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
+
 <head>
-    <title>Pengumuman - TPA Jami</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pengumuman | TPA Jami</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-    <a href="index.html">Beranda</a>
-    <a href="tentang.html">Tentang</a>
-    <a href="santri.html">Santri</a>
-    <a href="jadwal.html">Jadwal</a>
-    <a href="pengumuman.html">Pengumuman</a>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="nav-logo">
+        🕌 TPA Jami
+    </div>
+
+
+    <button
+        class="menu-toggle"
+        onclick="toggleMenu()">
+
+        ☰
+
+    </button>
+
+
+    <div
+        class="nav-links"
+        id="navLinks">
+
+        <a href="index.html">
+            Beranda
+        </a>
+
+        <a href="tentang.html">
+            Tentang
+        </a>
+
+        <a href="santri.html">
+            Santri
+        </a>
+
+        <a href="jadwal.html">
+            Jadwal
+        </a>
+
+        <a href="pengumuman.html">
+            Pengumuman
+        </a>
+
+        <a href="galeri.html">
+            Galeri
+        </a>
+
+    </div>
+
 </nav>
-        <h1>TPA Jami</h1>
-        <p>Pengumuman</p>
-    </header>
+
+
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        Pengumuman
+    </h1>
+
+    <p>
+        Informasi terbaru TPA Jami
+    </p>
+
+</header>
+
+
+
 <main>
-    <h2>Pengumuman TPA Jami</h2>
 
-    <div class="card">
-        <h3>📢 Jadwal TPA</h3>
+
+    <!-- INTRO -->
+
+    <section class="profile-box">
+
+        <h2>
+            📢 Pusat Informasi TPA
+        </h2>
+
         <p>
-            Kegiatan TPA Jami dilaksanakan setiap hari
-            Sabtu dan Minggu.
+            Halaman ini berisi informasi penting
+            mengenai kegiatan, jadwal, dan pengingat
+            untuk seluruh santri TPA Jami.
         </p>
-    </div>
 
-    <div class="card">
-        <h3>📖 Kegiatan Santri</h3>
         <p>
-            Santri mengikuti kegiatan membaca Iqro'
-            dan kegiatan pembelajaran lainnya.
+            Pastikan untuk selalu membaca pengumuman
+            agar tidak melewatkan informasi kegiatan.
         </p>
-    </div>
 
-    <div class="card">
-        <h3>⚠️ Pengingat untuk Santri</h3>
+    </section>
+
+
+
+    <!-- PENGUMUMAN -->
+
+    <section>
+
+        <h2 class="section-title">
+            📢 Informasi Terbaru
+        </h2>
+
+
+        <div class="cards">
+
+
+            <!-- PENGUMUMAN 1 -->
+
+            <div class="card">
+
+                <span class="badge-baru">
+                    INFORMASI
+                </span>
+
+
+                <h3>
+                    📅 Jadwal TPA
+                </h3>
+
+
+                <p>
+                    Kegiatan TPA Jami dilaksanakan
+                    setiap hari Sabtu dan Minggu.
+                </p>
+
+
+                <a href="jadwal.html">
+                    Lihat Jadwal →
+                </a>
+
+            </div>
+
+
+
+            <!-- PENGUMUMAN 2 -->
+
+            <div class="card">
+
+                <span class="badge-baru">
+                    KEGIATAN
+                </span>
+
+
+                <h3>
+                    📖 Kegiatan Santri
+                </h3>
+
+
+                <p>
+                    Santri mengikuti kegiatan membaca
+                    Iqro' dan berbagai kegiatan
+                    pembelajaran lainnya.
+                </p>
+
+
+                <a href="tentang.html">
+                    Lihat Kegiatan →
+                </a>
+
+            </div>
+
+
+
+            <!-- PENGUMUMAN 3 -->
+
+            <div class="card">
+
+                <span class="badge-baru">
+                    PENTING
+                </span>
+
+
+                <h3>
+                    ⚠️ Pengingat untuk Santri
+                </h3>
+
+
+                <p>
+                    Jangan lupa membawa kotak
+                    pensil/bolpen dan buku Iqro'
+                    serta jangan terlambat.
+                </p>
+
+
+                <a href="santri.html">
+                    Data Santri →
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PENGINGAT -->
+
+    <section class="value-box">
+
+        <h3>
+            📝 Catatan Penting
+        </h3>
+
+
         <p>
-            Jangan lupa membawa kotak pensil/bolpen
-            & juga buku Iqro' dan jangan terlambat.
+            Harap seluruh santri mengikuti kegiatan
+            dengan tertib, datang tepat waktu,
+            membawa perlengkapan belajar,
+            dan menjaga adab selama berada
+            di lingkungan TPA.
         </p>
-    </div>
 
-    <a href="index.html">← Kembali ke Beranda</a>
+    </section>
+
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <div>
+
+            <p class="cta-label">
+                TPA JAMI ZAADUL MA'AD
+            </p>
+
+
+            <h2>
+                Belajar Al-Qur'an,<br>
+                tumbuh dengan adab.
+            </h2>
+
+        </div>
+
+
+        <a
+            href="galeri.html"
+            class="btn-white">
+
+            Lihat Galeri
+
+        </a>
+
+    </section>
+
+
+
+    <!-- BACK -->
+
+    <a
+        href="index.html"
+        class="back-button">
+
+        ← Kembali ke Beranda
+
+    </a>
+
+
 </main>
 
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        🕌 TPA Jami
+    </h3>
+
+
+    <p>
+        Belajar Al-Qur'an,
+        Membentuk Generasi Qur'ani
+    </p>
+
+
+    <p>
+        © 2026 TPA Jami.
+        Semua hak dilindungi.
+    </p>
+
+</footer>
+
+
+
+<!-- MENU MOBILE -->
+
+<script>
+
+function toggleMenu() {
+
+    const navLinks =
+        document.getElementById("navLinks");
+
+    navLinks.classList.toggle("active");
+
+}
+
+</script>
+
+
 </body>
+
 </html>

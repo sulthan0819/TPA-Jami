@@ -1,109 +1,570 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="id">
+
 <head>
-    <title>Data Santri - TPA Jami</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Santri | TPA Jami</title>
+
     <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">Beranda</a>
-            <a href="tentang.html">Tentang</a>
-            <a href="santri.html">Santri</a>
-            <a href="jadwal.html">Jadwal</a>
-            <a href="pengumuman.html">Pengumuman</a>
-        </nav>
 
-        <h1>TPA Jami</h1>
-        <p>Data Santri</p>
-    </header>
+<!-- NAVBAR -->
 
-    <main>
-        <h2>Data Santri TPA Jami</h2>
-        <div class="search-box">
-    <input type="text" id="searchSantri" placeholder="🔎 Cari nama santri...">
+
+<div class="nav-logo">
+    <div class="logo-crop">
+        <img src="1000123293.jpg" alt="Logo Masjid Jami Zaadul Ma'ad">
+    </div>
+
+    <span>TPA Jami</span>
 </div>
-        <p class="jumlah-santri">Jumlah Santri: <strong>9 Orang</strong></p>
 
-        <table>
-            <tr>
-                <th>No</th>
-                <th>Nama Santri</th>
-            </tr>
+    <button
+        class="menu-toggle"
+        onclick="toggleMenu()">
 
-            <tr>
-                <td>1</td>
-                <td>Asyifa</td>
-            </tr>
+        ☰
 
-            <tr>
-                <td>2</td>
-                <td>Mutia Azzahra</td>
-            </tr>
+    </button>
 
-            <tr>
-                <td>3</td>
-                <td>Iffa</td>
-            </tr>
 
-            <tr>
-                <td>4</td>
-                <td>Alya</td>
-            </tr>
+    <div
+        class="nav-links"
+        id="navLinks">
 
-            <tr>
-                <td>5</td>
-                <td>Navia</td>
-            </tr>
+        <a href="index.html">
+            Beranda
+        </a>
 
-            <tr>
-                <td>6</td>
-                <td>Keisya Anindita</td>
-            </tr>
+        <a href="tentang.html">
+            Tentang
+        </a>
 
-            <tr>
-                <td>7</td>
-                <td>Keisya</td>
-            </tr>
+        <a href="santri.html">
+            Santri
+        </a>
 
-            <tr>
-                <td>8</td>
-                <td>Falin</td>
-            </tr>
+        <a href="jadwal.html">
+            Jadwal
+        </a>
 
-            <tr>
-                <td>9</td>
-                <td>Naura</td>
-            </tr>
-        </table>
+        <a href="pengumuman.html">
+            Pengumuman
+        </a>
 
-        <br>
+        <a href="galeri.html">
+            Galeri
+        </a>
 
-        <a href="index.html">← Kembali ke Beranda</a>
-    </main>
+    </div>
 
-</body>
-</html>
-        <a href="index.html">← Kembali ke Beranda</a>
-    </main>
+</nav>
+
+
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        Data Santri
+    </h1>
+
+    <p>
+        Daftar Santri TPA Jami
+    </p>
+
+</header>
+
+
+
+<main>
+
+
+    <!-- INTRO -->
+
+    <section class="profile-box">
+
+        <h2>
+            👨‍🎓 Santri TPA Jami
+        </h2>
+
+        <p>
+            Halaman ini berisi daftar santri yang
+            terdaftar dalam kegiatan TPA Jami.
+            Gunakan kolom pencarian untuk menemukan
+            nama santri dengan lebih cepat.
+        </p>
+
+    </section>
+
+
+
+    <!-- STATISTIK -->
+
+    <section>
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <h3>
+                    👨‍🎓 Santri
+                </h3>
+
+                <strong
+                    style="
+                        font-size: 36px;
+                        display: block;
+                        margin: 10px 0;
+                    ">
+
+                    9
+
+                </strong>
+
+                <p>
+                    Santri Terdaftar
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>
+                    📚 Kegiatan
+                </h3>
+
+                <strong
+                    style="
+                        font-size: 36px;
+                        display: block;
+                        margin: 10px 0;
+                    ">
+
+                    4
+
+                </strong>
+
+                <p>
+                    Pekan Kegiatan
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>
+                    🕌 TPA
+                </h3>
+
+                <strong
+                    style="
+                        font-size: 36px;
+                        display: block;
+                        margin: 10px 0;
+                    ">
+
+                    Jami
+
+                </strong>
+
+                <p>
+                    Zaadul Ma'ad
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- DATA SANTRI -->
+
+    <section class="santri-data">
+
+        <h2>
+            📋 Daftar Santri
+        </h2>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchSantri"
+                placeholder=" Cari nama santri..."
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <p class="jumlah-santri">
+
+            Jumlah Santri:
+            <strong>9 Orang</strong>
+
+        </p>
+
+
+        <!-- TABLE -->
+
+        <div class="table-wrapper">
+
+            <table id="tabelSantri">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            No
+                        </th>
+
+                        <th>
+                            Nama Santri
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>
+                            1
+                        </td>
+
+                        <td>
+                            Asyifa
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            2
+                        </td>
+
+                        <td>
+                            Mutia Azzahra
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            3
+                        </td>
+
+                        <td>
+                            Iffa
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            4
+                        </td>
+
+                        <td>
+                            Alya
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            5
+                        </td>
+
+                        <td>
+                            Navia
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            6
+                        </td>
+
+                        <td>
+                            Keisya Anindita
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            7
+                        </td>
+
+                        <td>
+                            Keisya
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            8
+                        </td>
+
+                        <td>
+                            Falin
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            9
+                        </td>
+
+                        <td>
+                            Naura
+                        </td>
+
+                    </tr>
+
+
+                </tbody>
+
+            </table>
+
+
+            <!-- EMPTY STATE -->
+
+            <div
+                id="santriTidakAda"
+                style="
+                    display: none;
+                    text-align: center;
+                    padding: 30px;
+                    color: #777;
+                ">
+
+                <strong>
+                    🔎 Santri tidak ditemukan
+                </strong>
+
+                <p>
+                    Coba gunakan nama yang berbeda.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- INFO -->
+
+    <section class="value-box">
+
+        <h3>
+            📖 Catatan
+        </h3>
+
+        <p>
+            Data santri digunakan sebagai daftar
+            administrasi TPA Jami dan dapat diperbarui
+            apabila terdapat santri baru.
+        </p>
+
+    </section>
+
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <div>
+
+            <p class="cta-label">
+                TPA JAMI ZAADUL MA'AD
+            </p>
+
+            <h2>
+                Belajar bersama,<br>
+                tumbuh bersama.
+            </h2>
+
+        </div>
+
+
+        <a
+            href="jadwal.html"
+            class="btn-white">
+
+            Lihat Jadwal
+
+        </a>
+
+    </section>
+
+
+
+    <!-- BACK -->
+
+    <a
+        href="index.html"
+        class="back-button">
+
+        ← Kembali ke Beranda
+
+    </a>
+
+
+</main>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+        🕌 TPA Jami
+    </h3>
+
+
+    <p>
+        Belajar Al-Qur'an,
+        Membentuk Generasi Qur'ani
+    </p>
+
+
+    <p>
+        © 2026 TPA Jami.
+        Semua hak dilindungi.
+    </p>
+
+</footer>
+
+
+
+<!-- JAVASCRIPT -->
+
 <script>
-    const searchInput = document.getElementById("searchSantri");
-    const rows = document.querySelectorAll("table tr");
 
-    searchInput.addEventListener("input", function () {
-        const keyword = this.value.toLowerCase();
+function toggleMenu() {
 
-        rows.forEach((row, index) => {
-            if (index === 0) return;
+    const navLinks =
+        document.getElementById("navLinks");
 
-            const nama = row.cells[1].textContent.toLowerCase();
+    navLinks.classList.toggle("active");
 
-            row.style.display = nama.includes(keyword) ? "" : "none";
+}
+
+
+
+const searchInput =
+    document.getElementById("searchSantri");
+
+const rows =
+    document.querySelectorAll(
+        "#tabelSantri tbody tr"
+    );
+
+const tidakAda =
+    document.getElementById(
+        "santriTidakAda"
+    );
+
+
+searchInput.addEventListener(
+    "input",
+    function () {
+
+        const keyword =
+            this.value
+                .toLowerCase()
+                .trim();
+
+
+        let ditemukan = false;
+
+
+        rows.forEach(function (row) {
+
+            const nama =
+                row.cells[1]
+                    .textContent
+                    .toLowerCase();
+
+
+            if (
+                nama.includes(keyword)
+            ) {
+
+                row.style.display = "";
+
+                ditemukan = true;
+
+            } else {
+
+                row.style.display = "none";
+
+            }
+
         });
-    });
+
+
+        tidakAda.style.display =
+            ditemukan
+            ? "none"
+            : "block";
+
+    }
+);
+
 </script>
+
+
 </body>
+
 </html>
