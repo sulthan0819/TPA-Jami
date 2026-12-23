@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Galeri | TPA Jami</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav class="navbar">
+
+    <div class="nav-logo">
+        🕌 TPA Jami
+    </div>
+
+    <button
+        class="menu-toggle"
+        onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="index.html">
+            Beranda
+        </a>
+
+        <a href="tentang.html">
+            Tentang
+        </a>
+
+        <a href="santri.html">
+            Santri
+        </a>
+
+        <a href="jadwal.html">
+            Jadwal
+        </a>
+
+        <a href="pengumuman.html">
+            Pengumuman
+        </a>
+
+        <a href="galeri.html">
+            Galeri
+        </a>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     GALERI HERO
+===================================================== -->
+
+<header class="gallery-hero">
+
+    <div class="gallery-hero-inner">
+
+        <span class="gallery-kicker">
+            TPA JAMI ZAADUL MA'AD
+        </span>
+
+        <h1>
+            Momen yang
+            <span>perlu dikenang.</span>
+        </h1>
+
+        <p>
+            Dokumentasi kegiatan, kebersamaan,
+            dan perjalanan belajar santri TPA Jami.
+        </p>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main>
+
+    <section class="section gallery-page">
+
+        <div class="section-title">
+
+            <p>
+                DOKUMENTASI
+            </p>
+
+            <h2>
+                Kegiatan Santri TPA Jami
+            </h2>
+
+            <span>
+                Momen belajar, bermain, dan tumbuh
+                bersama santri TPA Jami.
+            </span>
+
+        </div>
+
+
+        <!-- =================================================
+             GALLERY GRID
+        ================================================== -->
+
+        <div class="gallery-grid">
+
+
+            <!-- FOTO UTAMA -->
+
+            <div class="gallery-card">
+
+                <img
+                    src="galeri1.jpeg"
+                    alt="Kegiatan Santri TPA Jami"
+                >
+
+                <div class="gallery-caption">
+
+                    <h3>
+                        Kegiatan Santri TPA Jami
+                    </h3>
+
+                    <p>
+                        Dokumentasi kebersamaan dan kegiatan
+                        belajar santri TPA Jami.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TAMBAH FOTO 1 -->
+
+            <div class="gallery-card gallery-add">
+
+                <label for="foto1">
+
+                    <span>+</span>
+
+                    <strong>
+                        Tambah Foto
+                    </strong>
+
+                    <small>
+                        Pilih foto dari perangkat
+                    </small>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="foto1"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <!-- TAMBAH FOTO 2 -->
+
+            <div class="gallery-card gallery-add">
+
+                <label for="foto2">
+
+                    <span>+</span>
+
+                    <strong>
+                        Tambah Foto
+                    </strong>
+
+                    <small>
+                        Pilih foto dari perangkat
+                    </small>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="foto2"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+            <!-- TAMBAH FOTO 3 -->
+
+            <div class="gallery-card gallery-add">
+
+                <label for="foto3">
+
+                    <span>+</span>
+
+                    <strong>
+                        Tambah Foto
+                    </strong>
+
+                    <small>
+                        Pilih foto dari perangkat
+                    </small>
+
+                </label>
+
+                <input
+                    type="file"
+                    id="foto3"
+                    accept="image/*"
+                >
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <h3>
+        🕌 TPA Jami
+    </h3>
+
+    <p>
+        Belajar Al-Qur'an,
+        Membentuk Generasi Qur'ani
+    </p>
+
+    <p>
+        © 2026 TPA Jami.
+        Semua hak dilindungi.
+    </p>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+function toggleMenu() {
+
+    const navLinks =
+        document.getElementById("navLinks");
+
+    navLinks.classList.toggle("active");
+
+}
+
+
+/* =====================================================
+   PREVIEW FOTO
+===================================================== */
+
+const fotoInputs =
+    document.querySelectorAll(".gallery-add input");
+
+
+fotoInputs.forEach(function(input) {
+
+    input.addEventListener("change", function() {
+
+        const file =
+            input.files[0];
+
+
+        if (!file) {
+            return;
+        }
+
+
+        if (!file.type.startsWith("image/")) {
+
+            alert("Silakan pilih foto.");
+
+            return;
+        }
+
+
+        const reader =
+            new FileReader();
+
+
+        reader.onload = function(event) {
+
+            const card =
+                input.closest(".gallery-add");
+
+
+            card.innerHTML = "";
+
+
+            const img =
+                document.createElement("img");
+
+
+            img.src =
+                event.target.result;
+
+
+            img.alt =
+                "Foto kegiatan TPA Jami";
+
+
+            card.appendChild(img);
+
+        };
+
+
+        reader.readAsDataURL(file);
+
+    });
+
+});
+
+</script>
+
+
+</body>
+
+</html>
